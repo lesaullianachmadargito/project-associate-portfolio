@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Les' Aullian Achmad Argito | Project Associate portfolio</title>
+<meta name="description" content="Evidence behind the CV of Les' Aullian Achmad Argito for a Project Associate role: recruitment support, workshop logistics, spreadsheets and community work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;letter-spacing:normal}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Instrument Sans",system-ui,sans-serif;font-size:15px;line-height:22px;color:var(--t1);background:var(--bg);-webkit-font-smoothing:antialiased;transition:background-color .4s var(--ease),color .4s var(--ease)}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:root{--ease:cubic-bezier(.22,1,.36,1);--mono:"JetBrains Mono",ui-monospace,monospace;--serif:"Instrument Serif",Georgia,serif}
+
+/* five views, five ramps */
+body[data-view="brief"]{--bg:#f7f4ee;--card:#fdfbf7;--raised:#efe9df;--t1:#1f1b16;--t2:#5e554a;--t3:#736a5e;--line:rgba(31,27,22,.09);--accent:#a8481f;--on-accent:#fff;--veil:247,244,238;--bgop:.22}
+body[data-view="recruitment"]{--bg:#0b0d14;--card:#11141c;--raised:#1a1e28;--t1:#eef0f5;--t2:#a3a9b8;--t3:#8a92a6;--line:rgba(238,240,245,.09);--accent:#e3a857;--on-accent:#14110b;--veil:11,13,20;--bgop:.3}
+body[data-view="events"]{--bg:#f4f5f1;--card:#ffffff;--raised:#eaece5;--t1:#1a1d17;--t2:#4f5549;--t3:#666d60;--line:rgba(26,29,23,.1);--accent:#3f6b0d;--on-accent:#fff;--veil:244,245,241;--bgop:.22}
+body[data-view="sheets"]{--bg:#f5f7fa;--card:#ffffff;--raised:#eceff4;--t1:#111827;--t2:#4b5565;--t3:#636c7e;--line:rgba(17,24,39,.1);--accent:#1d4ed8;--on-accent:#fff;--veil:245,247,250;--bgop:.2}
+body[data-view="people"]{--bg:#161513;--card:#1c1a18;--raised:#262421;--t1:#efe9de;--t2:#aaa398;--t3:#938c80;--line:rgba(239,233,222,.09);--accent:#e48a5c;--on-accent:#1a120c;--veil:22,21,19;--bgop:.32}
+
+/* faded photo background, one per view */
+.bg{position:fixed;inset:0;z-index:-2;background-size:cover;background-position:center;opacity:0;transition:opacity .6s var(--ease);filter:saturate(.85)}
+.bg.on{opacity:var(--bgop)}
+.veil{position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(var(--veil),.55) 0%,rgba(var(--veil),.82) 45%,rgba(var(--veil),.94) 100%);transition:background .4s var(--ease)}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(var(--veil),.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;padding:0 32px;height:64px;display:flex;align-items:center;gap:24px}
+.mark{font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap}
+.mark span{color:var(--t3);font-weight:400}
+.tabs{position:relative;display:flex;gap:4px;margin:0 auto;padding:4px;border-radius:12px;background:var(--raised)}
+.tab{position:relative;z-index:1;border:0;background:none;height:36px;padding:0 16px;border-radius:8px;cursor:pointer;color:var(--t2);font-size:14px;font-weight:500;white-space:nowrap;transition:color .16s var(--ease)}
+.tab:hover{color:var(--t1)}
+.tab[aria-selected="true"]{color:var(--t1)}
+.tab:focus-visible,.btn:focus-visible,.thumb:focus-visible,.cellrow:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.pill{position:absolute;z-index:0;top:4px;height:36px;border-radius:8px;background:var(--card);box-shadow:0 1px 2px rgba(0,0,0,.08),inset 0 0 0 1px var(--line);transition:transform .35s var(--ease),width .35s var(--ease)}
+.cvlink{white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:10px;font-size:14px;font-weight:500;text-decoration:none;border:1px solid transparent;transition:background-color .16s var(--ease),border-color .16s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.btn.primary:hover{filter:brightness(1.06)}
+.btn.ghost{background:var(--card);border-color:var(--line);color:var(--t1)}
+.btn.ghost:hover{background:var(--raised)}
+.btn.small{height:34px;padding:0 12px;font-size:13px}
+.btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.5}
+
+main{max-width:1240px;margin:0 auto;padding:48px 32px 96px}
+.view{display:none}
+.view.on{display:block;animation:rise .45s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.view.on{animation:none}.pill,.bg{transition:none}}
+
+h1,h2,h3{margin:0;font-weight:500}
+h2{font-size:32px;line-height:38px}
+h3{font-size:18px;line-height:24px}
+p{margin:0}
+.lede{font-size:18px;line-height:28px;color:var(--t2);max-width:40rem}
+.muted{color:var(--t3)}
+.sec{color:var(--t2)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.num{font-variant-numeric:tabular-nums}
+.note{font-size:13px;line-height:20px;color:var(--t3)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:32px}
+.head .lede{margin-top:12px}
+.block{margin-top:64px}
+.block > h3{margin-bottom:16px}
+
+/* signature: the done tick */
+.tick{display:inline-flex;flex:none;width:16px;height:16px;border-radius:4px;border:1px solid var(--accent);align-items:center;justify-content:center;margin-top:3px}
+.tick svg{width:12px;height:12px;stroke:var(--accent);fill:none;stroke-width:2}
+.done{display:flex;gap:10px;align-items:flex-start}
+
+figure{margin:0}
+.thumb{display:block;width:100%;padding:0;border:0;background:var(--raised);border-radius:12px;overflow:hidden;cursor:zoom-in}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .3s var(--ease)}
+.thumb:hover img{transform:scale(1.02)}
+figcaption{font-size:13px;line-height:20px;color:var(--t3);margin-top:8px}
+
+/* 1. BRIEF */
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;min-height:calc(100vh - 220px)}
+.hero h1{font-family:var(--serif);font-size:64px;line-height:1.04;letter-spacing:-.02em;font-weight:400}
+.hero .lede{margin-top:24px}
+.actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.portrait{border-radius:20px;overflow:hidden;background:var(--raised);border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.portrait figcaption{margin:0;padding:12px 16px;display:flex;justify-content:space-between;gap:12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:48px}
+.stat{padding:20px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.stat b{display:block;font-size:30px;line-height:1;font-weight:500;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:12px;font-size:13px;line-height:20px;color:var(--t2)}
+.fit{width:100%;border-collapse:collapse;font-size:14px;line-height:21px}
+.fit th{text-align:left;font-weight:500;color:var(--t3);font-size:13px;padding:12px 20px;border-bottom:1px solid var(--line)}
+.fit td{padding:16px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+.fit tr:last-child td{border-bottom:0}
+.fit td:first-child{width:28%;font-weight:500}
+.fit td:last-child{width:120px;text-align:right;white-space:nowrap}
+.fit a{color:var(--accent);text-decoration:none;font-weight:500}
+.fit a:hover{text-decoration:underline}
+.gap td{color:var(--t2)}
+
+/* 2. RECRUITMENT */
+.funnel{padding:32px}
+.funnel-top{display:flex;justify-content:space-between;gap:24px;margin-bottom:24px}
+.frow{display:grid;grid-template-columns:200px 1fr 110px;gap:16px;align-items:center;height:40px}
+.frow .lab{font-size:14px;color:var(--t2)}
+.track{height:24px;border-radius:6px;background:var(--raised);overflow:hidden}
+.fill{height:100%;border-radius:6px;background:#3a4256;transform-origin:left;animation:grow .7s var(--ease) both}
+.frow.key .fill{background:var(--accent)}
+.frow.key .lab{color:var(--t1)}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.frow .val{font-family:var(--mono);font-size:13px;text-align:right;color:var(--t2)}
+.frow .val b{color:var(--t1);font-weight:500;margin-right:8px}
+.board{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.stage{padding:20px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.stage .no{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.stage ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:20px;color:var(--t2)}
+.docs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.docs .thumb{aspect-ratio:1075/1521}
+.docs .thumb img{object-position:top}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{padding:24px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.card h3{margin-bottom:12px}
+.card .done + .done{margin-top:12px}
+.flag{display:inline-block;font-family:var(--mono);font-size:12px;line-height:16px;padding:4px 8px;border-radius:6px;background:var(--raised);color:var(--t2)}
+
+/* 3. EVENTS: run sheet */
+.runwrap{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:start}
+.runsheet{position:sticky;top:96px;padding:24px}
+.runsheet h3{margin-bottom:4px}
+.rs{list-style:none;margin:16px 0 0;padding:0;font-size:14px;line-height:20px}
+.rs li{display:grid;grid-template-columns:52px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.rs .t{font-family:var(--mono);font-size:12px;color:var(--accent);padding-top:1px}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:var(--line)}
+.ev{position:relative;padding:0 0 48px 40px}
+.ev:last-child{padding-bottom:0}
+.ev .dot{position:absolute;left:0;top:4px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.ev .when{font-family:var(--mono);font-size:12px;color:var(--t3)}
+.ev h3{margin-top:4px}
+.ev p{margin-top:8px;color:var(--t2);max-width:44rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{font-family:var(--mono);font-size:12px;line-height:16px;padding:4px 8px;border-radius:6px;background:var(--raised);color:var(--t1)}
+.evphotos{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px;max-width:720px}
+.evphotos .thumb{aspect-ratio:16/10}
+.evphotos.one{grid-template-columns:1fr}
+
+/* 4. SHEETS: workbook */
+.wb{overflow:hidden;padding:0}
+.wb-tool{display:flex;align-items:center;gap:16px;height:48px;padding:0 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--t2)}
+.wb-tool .file{font-weight:500;color:var(--t1)}
+.wb-tool .sp{margin-left:auto}
+.fx{display:grid;grid-template-columns:64px 1fr;border-bottom:1px solid var(--line);min-height:48px}
+.fx .ref{display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:12px;color:var(--t2);border-right:1px solid var(--line)}
+.fx .bartext{padding:14px 16px;font-family:var(--mono);font-size:13px;line-height:20px;color:var(--t1)}
+.fx .bartext i{font-style:normal;color:var(--accent)}
+.gridwrap{overflow-x:auto}
+.grid{width:100%;border-collapse:collapse;font-size:14px;line-height:20px;min-width:900px}
+.grid th{font-family:var(--mono);font-weight:400;font-size:12px;color:var(--t3);background:var(--raised);height:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid th:first-child,.grid td:first-child{width:48px;text-align:center;font-family:var(--mono);font-size:12px;color:var(--t3);background:var(--raised)}
+.grid td{padding:10px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);vertical-align:top}
+.grid tr.hdr td{font-weight:500;color:var(--t2);font-size:13px}
+.cellrow{cursor:pointer;transition:background-color .12s var(--ease)}
+.cellrow:hover td:not(:first-child){background:rgba(29,78,216,.04)}
+.cellrow[aria-selected="true"] td:not(:first-child){background:rgba(29,78,216,.07)}
+.cellrow[aria-selected="true"] td:nth-child(2){box-shadow:inset 2px 0 0 var(--accent)}
+.grid td.n{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums}
+.sheettabs{display:flex;gap:4px;padding:8px 12px;border-top:1px solid var(--line);font-size:13px;background:var(--raised)}
+.sheettabs span{padding:4px 12px;border-radius:6px;color:var(--t3)}
+.sheettabs span.on{background:var(--card);color:var(--t1);box-shadow:inset 0 0 0 1px var(--line)}
+.detail{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;margin-top:24px;align-items:start}
+.detail .thumb{aspect-ratio:16/9}
+.detail .thumb img{object-fit:contain;background:#fff}
+
+/* 5. PEOPLE: field notes */
+.people-hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:64px}
+.people-hero h2{font-family:var(--serif);font-weight:400;font-size:56px;line-height:1.04;letter-spacing:-.02em}
+.quote{font-size:18px;line-height:28px;color:var(--t2);border-left:2px solid var(--accent);padding-left:20px}
+.story{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{display:flex;flex-direction:column;gap:12px}
+.step .no{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.step p{color:var(--t2);font-size:14px;line-height:21px}
+.step .thumb{aspect-ratio:1/1}
+.step .thumb img{object-position:center 30%}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:180px;gap:12px}
+.mosaic figure{position:relative}
+.mosaic .thumb{height:100%}
+.mosaic .w2{grid-column:span 2}
+.mosaic .h2{grid-row:span 2}
+.mosaic figcaption{position:absolute;left:8px;right:8px;bottom:8px;margin:0;padding:6px 10px;border-radius:8px;background:rgba(22,21,19,.82);color:#efe9de;font-size:12px;line-height:16px;pointer-events:none}
+.honest{margin-top:16px;padding:20px 24px}
+
+footer{border-top:1px solid var(--line);margin-top:96px;padding-top:24px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:13px;color:var(--t3)}
+footer a{color:var(--t2)}
+
+dialog{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:92vh}
+dialog::backdrop{background:rgba(10,10,12,.82)}
+dialog img{max-width:100%;max-height:82vh;border-radius:12px;margin:0 auto}
+dialog p{color:#ececec;font-size:14px;margin-top:12px;text-align:center}
+dialog button{position:fixed;top:16px;right:16px;height:36px;padding:0 14px;border-radius:8px;border:1px solid rgba(255,255,255,.2);background:rgba(30,30,32,.9);color:#eee;cursor:pointer}
+
+@media (max-width:1000px){
+  .bar{padding:0 16px;gap:12px}
+  .mark span{display:none}
+  .tabs{overflow-x:auto;scrollbar-width:none;margin:0}
+  .tabs::-webkit-scrollbar{display:none}
+  .cvlink .lbl{display:none}
+  main{padding:32px 16px 64px}
+  .hero,.runwrap,.people-hero,.detail,.split{grid-template-columns:1fr}
+  .hero{min-height:0;gap:32px}
+  .hero h1{font-size:40px}
+  .people-hero h2{font-size:40px}
+  .portrait{max-width:360px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .board{grid-template-columns:1fr 1fr}
+  .docs{grid-template-columns:repeat(2,1fr)}
+  .story{grid-template-columns:1fr}
+  .mosaic{grid-template-columns:repeat(2,1fr)}
+  .runsheet{position:static}
+  .funnel{padding:20px}
+  .funnel-top{flex-direction:column;gap:4px}
+  .frow{grid-template-columns:1fr auto;grid-template-areas:"lab val" "track track";gap:4px 8px;height:auto;padding:6px 0}
+  .frow .lab{grid-area:lab}.frow .val{grid-area:val}.frow .track{grid-area:track;height:16px}
+  .head{flex-direction:column;align-items:flex-start}
+  .fit td:first-child{width:auto}
+  .fit td:last-child{display:none}
+  .fit th:last-child{display:none}
+  h2{font-size:26px;line-height:32px}
+}
+@media (max-width:560px){
+  .board{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .tab{padding:0 12px}
+  .mark{display:none}
+}
+</style>
+</head>
+<body data-view="brief">
+<div class="bg on" data-bg="brief" style="background-image:url(assets/ilf-group.jpg)"></div>
+<div class="bg" data-bg="recruitment" style="background-image:url(assets/bhr-lab.jpg)"></div>
+<div class="bg" data-bg="events" style="background-image:url(assets/grit-stage.jpg)"></div>
+<div class="bg" data-bg="sheets" style="background-image:url(assets/icuc-group.jpg)"></div>
+<div class="bg" data-bg="people" style="background-image:url(assets/ecomaggot-racks.jpg)"></div>
+<div class="veil"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></symbol>
+</svg>
+
+<header>
+  <div class="bar">
+    <a class="mark" href="#brief">Les' Aullian Achmad Argito <span>&middot; Project Associate</span></a>
+    <nav class="tabs" role="tablist" aria-label="Portfolio sections">
+      <span class="pill" aria-hidden="true"></span>
+      <button class="tab" role="tab" id="t-brief" aria-controls="brief" aria-selected="true">Brief</button>
+      <button class="tab" role="tab" id="t-recruitment" aria-controls="recruitment" aria-selected="false">Recruitment</button>
+      <button class="tab" role="tab" id="t-events" aria-controls="events" aria-selected="false">Workshops and events</button>
+      <button class="tab" role="tab" id="t-sheets" aria-controls="sheets" aria-selected="false">Sheets and research</button>
+      <button class="tab" role="tab" id="t-people" aria-controls="people" aria-selected="false">People and purpose</button>
+    </nav>
+    <a class="btn ghost small cvlink" href="cv.pdf" target="_blank" rel="noopener"><svg><use href="#i-file"/></svg><span class="lbl">CV (PDF)</span></a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ 1. BRIEF ============ -->
+<section class="view on" id="brief" role="tabpanel" aria-labelledby="t-brief">
+  <div class="hero">
+    <div>
+      <h1>Recruitment, workshop logistics and spreadsheets, checked before they move on</h1>
+      <p class="lede">Agricultural Engineering graduate of Universitas Gadjah Mada (S.T.P., GPA 3.44/4.00), applying for Project Associate at Incendio. Each tab above opens one part of the role and shows the work behind it, with the numbers and the photos.</p>
+      <div class="actions">
+        <a class="btn primary" href="cv.pdf" target="_blank" rel="noopener"><svg><use href="#i-file"/></svg>Open CV (PDF)</a>
+        <a class="btn ghost" href="#recruitment" data-go="recruitment">See the recruitment work<svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="assets/portrait.jpg" alt="Les speaking with a microphone at a competition final">
+      <figcaption><span>Presenting SolarMove, WRI Indonesia competition</span><span class="mono">Nov 2025</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>50</b><span>Illustrative applicants taken through 5 stages in a recruitment case I built</span></div>
+    <div class="stat"><b>30+</b><span>Competition and programme teams I sourced, screened and led since 2022</span></div>
+    <div class="stat"><b>160</b><span>Residents verified in one 4-hour data session during community service</span></div>
+    <div class="stat"><b>1,528,767</b><span>Rows of research data checked before any analysis ran</span></div>
+  </div>
+
+  <div class="block">
+    <h3>What the posting asks, and where the evidence is</h3>
+    <div class="panel">
+      <table class="fit">
+        <thead><tr><th>From the posting</th><th>What I have done</th><th>Tab</th></tr></thead>
+        <tbody>
+          <tr><td>Recruitment: sourcing, scheduling, admin, interview</td><td>A 50-applicant recruitment case with a job analysis, a blind screening matrix, a written task and a 10-question structured interview. Real sourcing too: members for 30+ teams, each through a conversation about past work and a small trial task.</td><td><a href="#recruitment" data-go="recruitment">Recruitment</a></td></tr>
+          <tr><td>Other project support: admin, logistics for workshops</td><td>About 60 participants moved from registration to the final of a 3-month competition; PIC for 43 of 79 community-service activities; a 37-item expense report for a funded project.</td><td><a href="#events" data-go="events">Workshops</a></td></tr>
+          <tr><td>Structured, organised, fast but careful</td><td>An overstated research result caught before it reached the analysis (R2 0.37 on a random split, 0.13 on unseen plants). Planning and completing tasks scored 96.88 on my Diploma Supplement.</td><td><a href="#sheets" data-go="sheets">Sheets</a></td></tr>
+          <tr><td>Comfortable with Google Sheets and basic research</td><td>A spreadsheet with 238 formula cells, including QUERY, INDEX-MATCH and VLOOKUP, that won 1st place nationally; 8 business assumptions tested in the field.</td><td><a href="#sheets" data-go="sheets">Sheets</a></td></tr>
+          <tr><td>Communicates clearly and cares about people</td><td>A village government and 2 farmer groups kept aligned through a 7-month build; about 95 students per cohort guided as a lab co-assistant.</td><td><a href="#people" data-go="people">People</a></td></tr>
+          <tr><td>A purpose bigger than yourself</td><td>An IDR 100 million village grant that became a facility residents now operate.</td><td><a href="#people" data-go="people">People</a></td></tr>
+          <tr class="gap"><td>Stated openly</td><td>I have not worked in an HR department or consultancy, and I have not used an ATS or HRIS. I am not a Psychology graduate, so I can administer tests but not interpret psychological tests. The recruitment case uses fictional data.</td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. RECRUITMENT ============ -->
+<section class="view" id="recruitment" role="tabpanel" aria-labelledby="t-recruitment">
+  <div class="head">
+    <div>
+      <h2>Recruitment support</h2>
+      <p class="lede">A full hiring cycle I designed and ran on paper for a fictional sustainability consultancy, plus the real sourcing I have done for my own teams. Every count below comes from formulas in a 12-sheet workbook.</p>
+    </div>
+    <span class="flag">Illustrative data, fictional company and applicants</span>
+  </div>
+
+  <div class="panel funnel">
+    <div class="funnel-top">
+      <h3>From 50 applications to 1 hire</h3>
+      <span class="note mono">count &middot; share of previous step</span>
+    </div>
+    <div class="frow"><span class="lab">Applied</span><div class="track"><div class="fill" style="width:100%"></div></div><span class="val"><b>50</b></span></div>
+    <div class="frow"><span class="lab">Passed knock-out rules</span><div class="track"><div class="fill" style="width:88%;animation-delay:.05s"></div></div><span class="val"><b>44</b>88%</span></div>
+    <div class="frow"><span class="lab">Shortlisted after CV screen</span><div class="track"><div class="fill" style="width:40%;animation-delay:.1s"></div></div><span class="val"><b>20</b>45%</span></div>
+    <div class="frow"><span class="lab">Submitted written task</span><div class="track"><div class="fill" style="width:36%;animation-delay:.15s"></div></div><span class="val"><b>18</b>90%</span></div>
+    <div class="frow"><span class="lab">Interviewed</span><div class="track"><div class="fill" style="width:16%;animation-delay:.2s"></div></div><span class="val"><b>8</b>44%</span></div>
+    <div class="frow"><span class="lab">Finalists</span><div class="track"><div class="fill" style="width:6%;animation-delay:.25s"></div></div><span class="val"><b>3</b>38%</span></div>
+    <div class="frow key"><span class="lab">Hired</span><div class="track"><div class="fill" style="width:2%;animation-delay:.3s"></div></div><span class="val"><b>1</b>33%</span></div>
+  </div>
+
+  <div class="block">
+    <h3>The five stages</h3>
+    <div class="board">
+      <div class="stage"><span class="no">01</span><h3>Job analysis</h3><ul><li>5 tasks of the role, each weighted</li><li>Job description written from the tasks, not from a template</li><li>4 knock-out rules agreed before any CV</li></ul></div>
+      <div class="stage"><span class="no">02</span><h3>CV screening</h3><ul><li>Blind matrix: name, photo and campus hidden</li><li>5 criteria with 1-3-5 anchors</li><li>Borderline band re-scored blind</li></ul></div>
+      <div class="stage"><span class="no">03</span><h3>Written task</h3><ul><li>60-minute data task built from the job</li><li>Answer key written before scoring</li><li>3 scoring criteria</li></ul></div>
+      <div class="stage"><span class="no">04</span><h3>Interview</h3><ul><li>10 structured questions: behavioural, situational, technical</li><li>Two raters score alone, then compare</li><li>One integrity stop rule</li></ul></div>
+      <div class="stage"><span class="no">05</span><h3>Decision</h3><ul><li>One evaluation sheet per finalist</li><li>3 alternative weightings to test the choice</li><li>Hire and reserve recorded with reasons</li></ul></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3>Pages from the case study</h3>
+    <div class="docs">
+      <figure><button class="thumb" data-cap="Job analysis and job description"><img src="assets/sim-jobanalysis.jpg" alt="Case study page: job analysis and job description" loading="lazy"></button><figcaption>Job analysis and job description</figcaption></figure>
+      <figure><button class="thumb" data-cap="Candidate screening matrix with weighted criteria and anchors"><img src="assets/sim-screening.jpg" alt="Case study page: candidate screening matrix" loading="lazy"></button><figcaption>Screening matrix and anchors</figcaption></figure>
+      <figure><button class="thumb" data-cap="Structured interview guide with 1-3-5 anchors per question"><img src="assets/sim-interview.jpg" alt="Case study page: structured interview guide" loading="lazy"></button><figcaption>Structured interview guide</figcaption></figure>
+      <figure><button class="thumb" data-cap="Recruitment funnel, source effectiveness and timeline"><img src="assets/sim-funnel.jpg" alt="Case study page: recruitment funnel and metrics" loading="lazy"></button><figcaption>Funnel, sources and timeline</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="block split">
+    <div class="card">
+      <h3>Real sourcing, real deadlines</h3>
+      <div class="done"><span class="tick"><svg><use href="#i-check"/></svg></span><p class="sec">Sourced and screened members for 30+ competition and programme teams since 2022, always against a fixed registration deadline.</p></div>
+      <div class="done"><span class="tick"><svg><use href="#i-check"/></svg></span><p class="sec">Named the skill each seat needed before approaching anyone, then talked with each candidate about work they had actually finished and gave a small trial task.</p></div>
+      <div class="done"><span class="tick"><svg><use href="#i-check"/></svg></span><p class="sec">Graded about 95 students per cohort against one shared rubric across 5 lab co-assistant appointments, and compiled the scores for the lecturers.</p></div>
+    </div>
+    <div class="card">
+      <h3>What I can take off a consultant's plate</h3>
+      <div class="done"><span class="tick"><svg><use href="#i-check"/></svg></span><p class="sec">Set up a candidate tracker in Google Sheets with stage, source and next action for every person.</p></div>
+      <div class="done"><span class="tick"><svg><use href="#i-check"/></svg></span><p class="sec">Book interview slots, send confirmations and reminders, and keep the calendar and the tracker in step.</p></div>
+      <div class="done"><span class="tick"><svg><use href="#i-check"/></svg></span><p class="sec">Prepare interview packs with questions and anchors, collect both raters' scores and flag what is missing.</p></div>
+      <div class="done"><span class="tick"><svg><use href="#i-check"/></svg></span><p class="sec">Write a short weekly status for the client: funnel counts, blockers and the next step.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. EVENTS ============ -->
+<section class="view" id="events" role="tabpanel" aria-labelledby="t-events">
+  <div class="head">
+    <div>
+      <h2>Workshops, events and admin</h2>
+      <p class="lede">The project support side of the role: registration, documents, logistics and the paperwork after. On the left is how I would prepare a one-day workshop; on the right, the sessions and paperwork I have handled.</p>
+    </div>
+  </div>
+  <div class="runwrap">
+    <aside class="panel runsheet">
+      <h3>Run sheet for a one-day workshop</h3>
+      <p class="note">How I would prepare it, drawn from the sessions on the right</p>
+      <ul class="rs">
+        <li><span class="t">D-14</span><span>Confirm goal, audience, venue or link, and the facilitator's needs</span></li>
+        <li><span class="t">D-10</span><span>Open registration in a form linked to one tracking sheet</span></li>
+        <li><span class="t">D-7</span><span>Lock the agenda, materials, consumption and room setup</span></li>
+        <li><span class="t">D-3</span><span>Send confirmations; follow up anyone who has not replied</span></li>
+        <li><span class="t">D-1</span><span>Print the attendance list, test the equipment, brief the committee</span></li>
+        <li><span class="t">Day</span><span>Check-in against the list, keep time, note questions for follow-up</span></li>
+        <li><span class="t">D+1</span><span>Attendance recap, feedback summary, receipts, documentation folder</span></li>
+      </ul>
+    </aside>
+    <ol class="timeline">
+      <li class="ev"><span class="dot"></span><span class="when">2023 - 2024 &middot; BEM FTP UGM</span>
+        <h3>Business plan competition for senior-high students</h3>
+        <p>As junior staff I handled registration, document submission and participants' questions, then helped with the post-event evaluation. The following term I coordinated 7 division staff, each holding a different programme.</p>
+        <div class="chips"><span class="chip">~60 participants</span><span class="chip">10-person committee</span><span class="chip">3 months</span><span class="chip">online to offline final</span></div>
+      </li>
+      <li class="ev"><span class="dot"></span><span class="when">29 Jul 2025 &middot; KKN-PPM UGM, Tegalweru, Malang</span>
+        <h3>Rice-aid beneficiary verification at the village hall</h3>
+        <p>PIC for the data session: matching ID cards and family cards and confirming each household with the RT and RW heads. Over the whole posting I was PIC for 43 of 79 unit activities and logged 390 effective hours in 80 entries, against a 288-hour minimum.</p>
+        <div class="chips"><span class="chip">160 residents</span><span class="chip">4 hours</span><span class="chip">43 of 79 activities as PIC</span></div>
+        <div class="evphotos">
+          <figure><button class="thumb" data-cap="Excerpt from the KKN report describing the 29 Jul 2025 data session with 160 residents"><img src="assets/kkn-report.jpg" alt="Excerpt from the community service report about the data session" loading="lazy" style="object-fit:contain;background:#fff"></button><figcaption>Report excerpt, page 22 (Indonesian)</figcaption></figure>
+          <figure><button class="thumb" data-cap="Solar ultrasonic pest repeller in a citrus orchard, a separate KKN programme with a farmer training session"><img src="assets/kkn-device.jpg" alt="Solar ultrasonic pest repeller installed in a citrus orchard" loading="lazy"></button><figcaption>A separate KKN programme: solar pest repeller and farmer training</figcaption></figure>
+        </div>
+      </li>
+      <li class="ev"><span class="dot"></span><span class="when">Jan - Nov 2025 &middot; PKM-RE student research grant</span>
+        <h3>Closing a funded project on paper</h3>
+        <p>As team leader I took 5 researchers through planning, joint purchasing and the final report, and assembled the ethics submission as principal investigator.</p>
+        <div class="chips"><span class="chip">IDR 7.5 million grant</span><span class="chip">37 expense items, 4 categories</span><span class="chip">8-file ethics submission</span></div>
+      </li>
+      <li class="ev"><span class="dot"></span><span class="when">Jan - Sep 2026 &middot; as a participant</span>
+        <h3>Workshops and fellowships I sat in</h3>
+        <p>Being on the other side of the room shows what a good session needs. A 2-day B+HR Youth Action Lab (UNDP x Narasi Academy), and 177 days as a Founding Fellow of the Impact Leaders Fellowship (Pijar Foundation), with case masterclasses, mentor immersion and English reflection memos.</p>
+        <div class="evphotos">
+          <figure><button class="thumb" data-cap="B+HR Youth Action Lab, UNDP x Narasi Academy, Jan 2026 (participant)"><img src="assets/bhr-lab.jpg" alt="Group photo of B+HR Youth Action Lab participants" loading="lazy"></button><figcaption>B+HR Youth Action Lab, Jan 2026</figcaption></figure>
+          <figure><button class="thumb" data-cap="Impact Leaders Fellowship 2026, Pijar Foundation"><img src="assets/ilf-session.jpg" alt="Impact Leaders Fellowship participants with certificates" loading="lazy"></button><figcaption>Impact Leaders Fellowship 2026</figcaption></figure>
+        </div>
+      </li>
+      <li class="ev"><span class="dot"></span><span class="when">Feb - Apr 2026 &middot; The GRIT Project 2026</span>
+        <h3>Presenting a final when I could not be in the room</h3>
+        <p>I presented the final of GRIT Pangan Aman online and the organisers received the award on stage. Remote coordination with an event team, on their timetable.</p>
+        <div class="chips"><span class="chip">1st place, national, individual</span><span class="chip">IDR 3 million prize</span></div>
+        <div class="evphotos">
+          <figure><button class="thumb" data-cap="GRIT 2026 final: presenting online on the main screen"><img src="assets/grit-stage.jpg" alt="Les presenting online, shown on the main screen at the GRIT final" loading="lazy"></button><figcaption>Presenting online on the main screen</figcaption></figure>
+          <figure><button class="thumb" data-cap="GRIT 2026: the organisers holding up the 1st place board"><img src="assets/grit-award.jpg" alt="Organisers holding the first place award board" loading="lazy"></button><figcaption>Organisers holding the 1st place board</figcaption></figure>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 4. SHEETS ============ -->
+<section class="view" id="sheets" role="tabpanel" aria-labelledby="t-sheets">
+  <div class="head">
+    <div>
+      <h2>Google Sheets and basic research</h2>
+      <p class="lede">Where my work lives in rows and columns. Click a row to read what I did and what I checked.</p>
+    </div>
+  </div>
+
+  <div class="panel wb">
+    <div class="wb-tool"><svg width="16" height="16" style="stroke:currentColor;fill:none;stroke-width:1.5"><use href="#i-file"/></svg><span class="file">evidence_log</span><span class="muted">6 rows</span><span class="sp mono">tabular, every number from a source file</span></div>
+    <div class="fx"><span class="ref" id="fxref">B2</span><div class="bartext" id="fxtext"></div></div>
+    <div class="gridwrap">
+      <table class="grid" id="grid">
+        <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr></thead>
+        <tbody>
+          <tr class="hdr"><td>1</td><td>Project</td><td>Tools</td><td>Size</td><td>Check I ran</td><td>Outcome</td></tr>
+          <tr class="cellrow" tabindex="0" aria-selected="true" data-i="0"><td>2</td><td>GRIT Pangan Aman, batch and expiry tracker</td><td>Google Sheets: QUERY, INDEX-MATCH, VLOOKUP</td><td class="n">238 formula cells</td><td>Tested on a 3-product sample</td><td>1st place nationally, individual</td></tr>
+          <tr class="cellrow" tabindex="0" aria-selected="false" data-i="1"><td>3</td><td>Thesis data, Smart Agriculture Research Center</td><td>Excel Power Query, PivotTable, Python</td><td class="n">3,025 files &middot; 1,528,767 rows</td><td>Model re-tested plant by plant</td><td>R2 0.37 random split, 0.13 unseen plants</td></tr>
+          <tr class="cellrow" tabindex="0" aria-selected="false" data-i="2"><td>4</td><td>Recruitment case</td><td>Excel formulas</td><td class="n">12 sheets &middot; 50 applicants</td><td>3 alternative weightings</td><td>Every count traceable to a formula</td></tr>
+          <tr class="cellrow" tabindex="0" aria-selected="false" data-i="3"><td>5</td><td>Young Impact Generator Fellowship</td><td>Field observation, interview</td><td class="n">8 assumptions</td><td>3 days on site, 1 farmer interview</td><td>4 held, 4 rejected</td></tr>
+          <tr class="cellrow" tabindex="0" aria-selected="false" data-i="4"><td>6</td><td>SolarMove, WRI Indonesia competition</td><td>Public reports, national statistics, Vensim</td><td class="n">3 scenarios to 2060</td><td>Sensitivity on the grid emission factor</td><td>1 of 6 national finalists</td></tr>
+          <tr class="cellrow" tabindex="0" aria-selected="false" data-i="5"><td>7</td><td>LETS Academy policy brief</td><td>Desk research</td><td class="n">14 pages &middot; 6 authors</td><td>Barriers grouped into 4 categories</td><td>Group 2: Best Group</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="sheettabs"><span class="on">evidence_log</span><span>sources</span><span>notes</span></div>
+  </div>
+
+  <div class="detail">
+    <div class="card" id="dcard"><h3 id="dtitle"></h3><p class="sec" id="dbody" style="margin-top:12px"></p><p class="note" id="dnote" style="margin-top:12px"></p></div>
+    <figure><button class="thumb" id="dthumb" data-cap=""><img id="dimg" src="assets/grit-dashboard.jpg" alt=""></button><figcaption id="dcap"></figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ 5. PEOPLE ============ -->
+<section class="view" id="people" role="tabpanel" aria-labelledby="t-people">
+  <div class="people-hero">
+    <h2>The projects I come back to end with people running something themselves</h2>
+    <p class="quote">I studied agriculture from vocational school in South Jakarta to UGM. What stayed with me is less the engineering than the moment a village, a team or a class can carry on without me. Helping people find the right work, and helping teams find the right people, is the same kind of work at a larger scale.</p>
+  </div>
+
+  <h3 style="margin-bottom:16px">EcoMaggot Village, Wonokerto, Sleman</h3>
+  <div class="story">
+    <div class="step"><span class="no">01 &middot; Oct 2025</span><figure><button class="thumb" data-cap="PLN SustainAction 2025 final"><img src="assets/pln-stage.jpg" alt="On stage at the PLN SustainAction 2025 final" loading="lazy" style="object-position:center 78%"></button></figure><h3>Winning the grant</h3><p>As program leader I took a 6-person team through the proposal, work plan and jury pitch. 3rd place nationally among 2,000+ participants, with an IDR 100 million implementation grant.</p></div>
+    <div class="step"><span class="no">02 &middot; Nov 2025 - May 2026</span><figure><button class="thumb" data-cap="The 3 x 12 m fly house and greenhouse in Wonokerto"><img src="assets/fly-house.jpg" alt="The fly house and greenhouse built in the village" loading="lazy"></button></figure><h3>Building with the village</h3><p>Seven months of agreeing timelines and handover with the village government, a women's farmer group and a farmer group, while a 3 x 12 m fly house and greenhouse went up.</p></div>
+    <div class="step"><span class="no">03 &middot; 2026</span><figure><button class="thumb" data-cap="Sorting black soldier fly larvae from salak waste"><img src="assets/larvae.jpg" alt="Hands sorting black soldier fly larvae" loading="lazy"></button></figure><h3>Handing it over</h3><p>The facility is now operated by residents. The proposal's figures, such as 75 beneficiaries, are targets; production results have not been verified yet, so I do not quote them.</p></div>
+  </div>
+
+  <div class="block">
+    <h3>Teams and communities</h3>
+    <div class="mosaic">
+      <figure class="w2 h2"><button class="thumb" data-cap="PLN SustainAction 2025, the EcoMaggot team with the award board"><img src="assets/pln-award.jpg" alt="EcoMaggot team holding the award board" loading="lazy"></button><figcaption>EcoMaggot team, PLN SustainAction 2025</figcaption></figure>
+      <figure class="w2"><button class="thumb" data-cap="CircuLarva, 1st Winner of the BA-SE Global Social Enterprise Competition 2026. I led the team; two teammates delivered the final pitch."><img src="assets/circularva-deck.jpg" alt="CircuLarva title slide" loading="lazy"></button><figcaption>CircuLarva: BA-SE 2026 1st Winner, team leader</figcaption></figure>
+      <figure><button class="thumb" data-cap="Racks inside the EcoMaggot facility"><img src="assets/ecomaggot-racks.jpg" alt="Racks inside the facility" loading="lazy"></button><figcaption>Racks in the facility</figcaption></figure>
+      <figure><button class="thumb" data-cap="Screen house during construction"><img src="assets/screen-house.jpg" alt="Screen house during construction" loading="lazy"></button><figcaption>During construction</figcaption></figure>
+      <figure class="w2"><button class="thumb" data-cap="ROOTS SDGs Competition 2025, Grand Winner, RainPurify team (I was team leader)"><img src="assets/roots-team.jpg" alt="RainPurify team at the ROOTS SDGs awards" loading="lazy"></button><figcaption>RainPurify: ROOTS SDGs 2025 Grand Winner</figcaption></figure>
+      <figure class="w2"><button class="thumb" data-cap="PPK Ormawa 2024: the team surveyed 5 villages before choosing Wonokerto (I was a team member)"><img src="assets/ppk-field.jpg" alt="Student team at a village gate during the survey" loading="lazy" style="object-position:center 72%"></button><figcaption>2024 survey of 5 villages, as a team member</figcaption></figure>
+    </div>
+    <div class="panel honest">
+      <div class="done"><span class="tick"><svg><use href="#i-check"/></svg></span><p class="sec">Vice Project Manager, Titik Terang Community (Mar - Jul 2026): a fully remote board of 20 to 30 people. The COO's reference letter calls me "a dependable, proactive, and positive presence".</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>Les' Aullian Achmad Argito &middot; <a href="mailto:lesargito@gmail.com">lesargito@gmail.com</a> &middot; <a href="https://www.linkedin.com/in/lesaullianachmadargito" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="cv.pdf" target="_blank" rel="noopener">CV</a></span>
+  <span>Personal portfolio for a job application, not affiliated with Incendio or its clients. Photos are my own documentation or public award events. Facts as of Dec 2026.</span>
+</footer>
+</main>
+
+<dialog id="lb"><button type="button" id="lbx">Close</button><img id="lbimg" alt=""><p id="lbcap"></p></dialog>
+
+<script>
+(function(){
+  var views=['brief','recruitment','events','sheets','people'];
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var pill=document.querySelector('.pill');
+  function place(){
+    var t=document.querySelector('.tab[aria-selected="true"]');
+    pill.style.width=t.offsetWidth+'px';
+    pill.style.transform='translateX('+(t.offsetLeft-4)+'px)';
+  }
+  function show(v,push){
+    if(views.indexOf(v)<0) v='brief';
+    document.body.dataset.view=v;
+    tabs.forEach(function(t){t.setAttribute('aria-selected',t.id==='t-'+v?'true':'false');t.tabIndex=t.id==='t-'+v?0:-1});
+    document.querySelectorAll('.view').forEach(function(s){s.classList.toggle('on',s.id===v)});
+    document.querySelectorAll('.bg').forEach(function(b){b.classList.toggle('on',b.dataset.bg===v)});
+    place();
+    var at=document.getElementById('t-'+v), nav=document.querySelector('.tabs'); nav.scrollLeft=at.offsetLeft-nav.clientWidth/2+at.offsetWidth/2;
+    if(push) history.replaceState(null,'','#'+v);
+    window.scrollTo({top:0,left:0,behavior:'instant'});
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.id.slice(2),true)});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0; if(!d) return;
+      var n=tabs[(i+d+tabs.length)%tabs.length]; n.focus(); show(n.id.slice(2),true);
+    });
+  });
+  document.querySelectorAll('[data-go]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();show(a.dataset.go,true)})});
+  document.querySelector('.mark').addEventListener('click',function(e){e.preventDefault();show('brief',true)});
+  window.addEventListener('resize',place);
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false)});
+  if(document.fonts) document.fonts.ready.then(place);
+  if('scrollRestoration' in history) history.scrollRestoration='manual';
+  show(location.hash.slice(1)||'brief',false);
+  window.addEventListener('load',function(){setTimeout(function(){window.scrollTo({top:0,left:0,behavior:'instant'})},0)});
+
+  // workbook rows
+  var rows=[
+    {t:'GRIT Pangan Aman',ref:'B2',fx:'<i>Google Sheets</i> 238 formula cells: 47 INDEX-MATCH, 14 VLOOKUP, 3 QUERY',b:'A spreadsheet tool for small food businesses: every batch gets a code and an expiry date, and the sheet ranks stock so the batch that expires first leaves first. I designed the batch codes and the first-expired-first-out logic and tested them on a 3-product sample. It won 1st place nationally as an individual entry at The GRIT Project 2026.',n:'The sample bookkeeping is illustrative, not a real shop\'s sales.',img:'grit-dashboard.jpg',cap:'Dashboard of the tracker on the 3-product sample'},
+    {t:'Thesis data, Smart Agriculture Research Center UGM',ref:'B3',fx:'<i>Excel Power Query + PivotTable</i> 3,025 CSV files consolidated into 1,528,767 rows',b:'Raw exports from a measurement instrument became one analysis-ready dataset. I standardised every import step and checked each sample before running any model. When I re-tested the model plant by plant, predictive R2 fell from 0.37 on a random split to 0.13 on unseen plants, so I limited every conclusion to what held.',n:'The re-test was part of analysis continued after graduation, not of the conference talks.',img:'sarc-slide.jpg',cap:'Title slide of a 2026 talk on lettuce leaf impedance'},
+    {t:'Recruitment case',ref:'B4',fx:'<i>Excel</i> 12 sheets, every rank, count and decision is a formula',b:'The workbook behind the Recruitment tab: applicant list, knock-out checks, the blind screening matrix, written-task and interview scores, the evaluation sheet and the funnel. Changing a weight recalculates the ranking, which is how the 3 alternative weightings were tested.',n:'Company, applicants and scores are fictional.',img:'sim-funnel.jpg',cap:'Funnel and metrics page from the case study'},
+    {t:'Young Impact Generator Fellowship 2026',ref:'B5',fx:'<i>Field research</i> 8 assumptions, 3 days of observation, 1 farmer interview',b:'I tested 8 assumptions behind a business idea for rejected salak fruit in Wonokerto. 4 held and 4 did not, so the solution moved from training farmers to one collection point with one guaranteed buyer.',n:'Selected Fellow, Batch 2, The Local Enablers.',img:'screen-house.jpg',cap:'Wonokerto, where the assessment took place'},
+    {t:'SolarMove, WRI Indonesia climate-modelling competition',ref:'B6',fx:'<i>Desk research</i> public reports and national statistics into a Vensim model',b:'As team leader I modelled Scope 1 and 2 emissions of the Transjakarta bus fleet to 2060 under 3 scenarios, built from public reports and national statistics, then tested how sensitive the result was to the grid emission factor. The team was 1 of 6 national finalists.',n:'A model and its sensitivity, not measured emissions.',img:'presenting.jpg',cap:'Presenting SolarMove'},
+    {t:'LETS Academy 2026 policy brief',ref:'B7',fx:'<i>Desk research</i> 14 pages, 6 authors, 4 barrier categories',b:'With five co-authors I wrote a rooftop-solar policy brief. My part was the problem analysis, the solution framework and the recommendations. Our group received Best Group and Best Creative Content.',n:'Group awards, shared with the other authors.',img:'lets-group.jpg',cap:'Best Group certificate, LETS Academy 2026'}
+  ];
+  var crs=[].slice.call(document.querySelectorAll('.cellrow'));
+  function pick(i){
+    var r=rows[i];
+    crs.forEach(function(c){c.setAttribute('aria-selected',c.dataset.i==i?'true':'false')});
+    document.getElementById('fxref').textContent=r.ref;
+    document.getElementById('fxtext').innerHTML=r.fx;
+    document.getElementById('dtitle').textContent=r.t;
+    document.getElementById('dbody').textContent=r.b;
+    document.getElementById('dnote').textContent=r.n;
+    var im=document.getElementById('dimg'); im.src='assets/'+r.img; im.alt=r.cap;
+    document.getElementById('dcap').textContent=r.cap;
+    document.getElementById('dthumb').dataset.cap=r.cap;
+  }
+  crs.forEach(function(c){
+    c.addEventListener('click',function(){pick(+c.dataset.i)});
+    c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(+c.dataset.i)}});
+  });
+  pick(0);
+
+  // lightbox
+  var lb=document.getElementById('lb');
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.thumb'); if(!b) return;
+    var img=b.querySelector('img');
+    document.getElementById('lbimg').src=img.src;
+    document.getElementById('lbimg').alt=img.alt;
+    document.getElementById('lbcap').textContent=b.dataset.cap||img.alt;
+    lb.showModal();
+  });
+  document.getElementById('lbx').addEventListener('click',function(){lb.close()});
+  lb.addEventListener('click',function(e){if(e.target===lb) lb.close()});
+})();
+</script>
+</body>
+</html>
